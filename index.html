@@ -159,7 +159,7 @@
         <span class="role-badge">Data Infrastructure</span>
         <span class="role-badge">Distributed Data Systems</span>
       </div>
-      <p class="hero-summary">Seasoned data professional with 5+ years optimizing the full data lifecycle—from ingestion and transformation through reporting-ready datasets and applied ML. Builds SQL, Python and R workflows for revenue, growth, churn, retention and lifecycle analytics, including incrementality testing, marketing mix modelling, multi-market measurement and automated reporting. Partners with leadership to deliver scalable analytics products that support commercial decisions.</p>
+      <p class="hero-summary">5+ years in data, covering everything from ingestion and transformation to reporting-ready datasets and applied ML. I write SQL, Python and R workflows for revenue, growth, churn, retention and lifecycle analytics, including incrementality testing, marketing mix modelling, multi-market measurement and automated reporting. I work closely with leadership on the analytics they use to make commercial decisions.</p>
       <div class="hero-btns">
         <a href="#projects" class="btn btn-primary">My Projects</a>
         <a href="#contact" class="btn btn-outline">Contact Me</a>
@@ -208,8 +208,8 @@
           </div>
         </div>
         <p class="about-bio">
-          I’m Abdullah Arshad, a Senior Data Architect based in Toronto. I optimize the full data lifecycle—from ingestion and transformation through reporting-ready datasets and applied ML. I build SQL, Python and R workflows for revenue, growth, churn, retention and lifecycle analytics, including incrementality testing, marketing mix modelling, and multi-market measurement. My work has focused on building dependable data flows, analytics products, transformation logic, and governance standards that help teams work from more stable and trusted data.<br><br>
-          My experience sits between data architecture and analytics engineering, with a growing focus on the distributed-systems layer underneath both — multi-cluster reconciliation, large-scale identity resolution, and pipeline reliability at production scale. I build systems that make data easier to deliver, understand, and use across the business, with hands-on work in SQL, Python, R, PySpark, Snowflake, BigQuery, dbt, AWS, Grafana, workflow orchestration, and documentation. I’m especially interested in analytics engineering, data engineering, and data-platform roles where strong data modelling, reliable pipelines, predictive analytics, and stakeholder enablement all matter.
+          I’m Abdullah Arshad, a Senior Data Architect based in Toronto. I've spent the last few years at StackAdapt working on pipelines, data models, analytics products and governance, so that teams across the company can trust the numbers they report on. Most of my day-to-day is SQL, Python and R for revenue, growth, churn, retention and lifecycle analytics, plus incrementality testing, marketing mix modelling and multi-market measurement.<br><br>
+          My work falls somewhere between data architecture and analytics engineering. Lately I've been spending more time on the distributed-systems side: reconciling data across multiple clusters, resolving identities at scale, and keeping production pipelines reliable. The tools I use most are SQL, Python, R, PySpark, Snowflake, BigQuery, dbt, AWS, Grafana and workflow orchestrators. I'm looking at analytics engineering, data engineering and data platform roles, especially ones that care about good data modelling and pipelines people can rely on.
         </p>
       </div>
       <div>
@@ -263,7 +263,7 @@
           <h4>Currently Building</h4>
           <div class="skills-tags">
             <span class="skill-tag">Go</span><span class="skill-tag">Kafka</span><span class="skill-tag">SQS</span><span class="skill-tag">Kinesis</span>
-            <span class="skill-tag">Terraform</span><a href="https://www.coursera.org/professional-certificates/data-engineering" target="_blank" rel="noopener noreferrer" class="skill-tag" style="text-decoration:none">DeepLearning.AI Data Engineering Cert — 60% →</a>
+            <span class="skill-tag">Terraform</span><a href="https://www.coursera.org/professional-certificates/data-engineering" target="_blank" rel="noopener noreferrer" class="skill-tag" style="text-decoration:none">DeepLearning.AI Data Engineering Cert (60%) →</a>
           </div>
         </div>
       </div>
@@ -368,7 +368,7 @@
   <div class="section-inner">
     <p class="section-label">Work</p>
     <h2 class="section-title">Projects</h2>
-    <p style="color:var(--muted);font-size:.9rem;margin-top:-1.75rem;margin-bottom:2rem">Full code for every project below is anonymized and public — browse the <a href="https://github.com/abdullaharshad0SA/my-portfolio" target="_blank" style="color:var(--accent)">complete repo on GitHub</a>.</p>
+    <p style="color:var(--muted);font-size:.9rem;margin-top:-1.75rem;margin-bottom:2rem">Code for the linked projects is anonymized and public in my <a href="https://github.com/abdullaharshad0SA/my-portfolio" target="_blank" style="color:var(--accent)">portfolio repo on GitHub</a>.</p>
     <div class="projects-grid">
 
       <div class="project-card">
@@ -385,7 +385,7 @@
         <div class="project-title">Log-Level Delivery Automation</div>
         <div class="project-role">Data Platform / Automation</div>
         <p class="project-desc">
-        Built a parametrized, polymorphic delivery engine (adapter pattern) that replaced manual per-client SQL extraction. Accepts runtime parameters from Kestra, routes output across four destination types (Google Drive, BigQuery, S3, SFTP), and uses in-memory buffer streaming to avoid disk exhaustion on large extracts. Saved 100+ analyst hours in a single quarter.
+        Replaced manual per-client SQL extracts with one parameterized delivery engine built on an adapter pattern. Kestra passes in the parameters at runtime, and the output goes to Google Drive, BigQuery, S3 or SFTP. Large extracts stream through memory buffers so they don't fill up the disk. It saved analysts over 100 hours in a single quarter.
         </p>
         <div class="project-tags">
           <span class="project-tag">Kestra</span>
@@ -401,7 +401,7 @@
         <div class="project-title">Identity Resolution Pipeline</div>
         <div class="project-role">Distributed Data Processing</div>
         <p class="project-desc">
-        End-to-end PySpark pipeline resolving entity metadata across 80GB+ datasets. Flattens identity graphs using window functions, handles 1-to-many identity collisions with deterministic assignment, and achieves ~70% fill rate on proprietary synthetic keys against a 50% target — delivered as compressed PSV via secure SFTP.
+        PySpark pipeline that resolves entity metadata across 80GB+ of data. It flattens identity graphs with window functions and settles 1-to-many identity collisions with a deterministic rule. Fill rate on our synthetic keys came in around 70%, against a 50% target. Output ships as compressed PSV over SFTP.
         </p>
         <div class="project-tags">
           <span class="project-tag">PySpark</span>
@@ -417,7 +417,7 @@
         <div class="project-title">Data Quality Validation</div>
         <div class="project-role">Distributed Reconciliation</div>
         <p class="project-desc">
-        Automated hourly QA checker reconciling raw bidstream logs across 4 production Redshift clusters against aggregated TiDB records. Applies SKAdNetwork deduplication, flags discrepancies over configurable thresholds, posts incidents to Slack, and upserts audit logs to Snowflake via Kestra orchestration.
+        Hourly QA job that checks raw bidstream logs on 4 production Redshift clusters against the aggregated records in TiDB. It dedupes SKAdNetwork events, flags any gap above a configurable threshold, posts it to Slack, and writes an audit log to Snowflake. Kestra runs the schedule.
         </p>
         <div class="project-tags">
           <span class="project-tag">Redshift</span>
@@ -433,7 +433,7 @@
         <div class="project-title">Data Pipeline Monitoring</div>
         <div class="project-role">Reliability Engineering</div>
         <p class="project-desc">
-        OOP-based monitoring framework (Python dataclasses) running six integrity tests — missing values, referential integrity, uniqueness, freshness, domain constraints, and financial reconciliation — to catch silent pipeline failures before they hit downstream reporting.
+        Monitoring framework built on Python dataclasses. It runs six checks (missing values, referential integrity, uniqueness, freshness, domain constraints and financial reconciliation) to catch pipelines that fail quietly before the bad data reaches reports.
         </p>
         <div class="project-tags">
           <span class="project-tag">Python</span>
@@ -448,7 +448,7 @@
         <div class="project-title">Multi-Touch Attribution Modeling</div>
         <div class="project-role">Statistical Modeling</div>
         <p class="project-desc">
-        Automated attribution framework applying four simultaneous models — First Touch, Last Touch, Even Split, Position-Weighted U-Shaped — with strict input sanitization for orphan records, collisions, and timeline inversions. Normalizes fractional allocations to guarantee 100% revenue distribution accuracy.
+        Runs four attribution models side by side: First Touch, Last Touch, Even Split and a position-weighted U-shape. Inputs are cleaned first to handle orphan records, collisions and out-of-order timestamps. Fractional credit is normalized so every dollar of revenue gets assigned exactly once.
         </p>
         <div class="project-tags">
           <span class="project-tag">Pandas</span>
@@ -460,7 +460,7 @@
 
       <div class="project-card">
         <div class="project-icon">🗂️</div>
-        <div class="project-title">SQL Models — dbt Analytics</div>
+        <div class="project-title">dbt SQL Models</div>
         <div class="project-role">Data Modelling</div>
         <p class="project-desc">
         dbt models for campaign reporting: a conversion-path model at event-level grain with deduplication, journey rollup, and time-to-conversion buckets, plus a campaign delivery-quality report combining goal/budget logic with reporting-health flags.
@@ -505,7 +505,7 @@
         <div class="project-title">Ivy AI Knowledge Base</div>
         <div class="project-role">AI / Data Governance</div>
         <p class="project-desc">
-          Contributed validated analytics knowledge to Ivy, StackAdapt's internal AI assistant. Created and maintained knowledge-base content on data architecture, ETL/ELT, dbt, governance, Salesforce reporting and analytics workflows. Enabled team-wide access to consistent, policy-aligned guidance.
+          Wrote and checked knowledge-base content for Ivy, StackAdapt's internal AI assistant, covering data architecture, ETL/ELT, dbt, governance, Salesforce reporting and analytics workflows. This means people across the company get the same answers, and those answers follow our data policies.
         </p>
         <div class="project-tags">
           <span class="project-tag">AI Knowledge Base</span>
@@ -564,7 +564,7 @@
         <div>
           <div class="edu-school">Toronto Metropolitan University</div>
           <div class="edu-degree" style="font-weight:400;opacity:.9">(formerly known as Ryerson University)</div>
-          <div class="edu-degree">Certificate — Data Analytics, Big Data and Predictive Analytics</div>
+          <div class="edu-degree">Certificate in Data Analytics, Big Data and Predictive Analytics</div>
           <div class="edu-year">2019 – 2020</div>
         </div>
       </div>
@@ -578,7 +578,7 @@
         <div>
           <div class="edu-school">Toronto Metropolitan University</div>
           <div class="edu-degree" style="font-weight:400;opacity:.9">(formerly known as Ryerson University)</div>
-          <div class="edu-degree">B.A.Sc. — Electrical Engineering</div>
+          <div class="edu-degree">B.A.Sc. in Electrical Engineering</div>
           <div class="edu-year">2012 – 2017</div>
         </div>
       </div>
@@ -592,10 +592,10 @@
     <p class="section-label">Credentials</p>
     <h2 class="section-title">Certifications</h2>
     <div class="cert-grid">
-      <a class="cert-pill" href="https://www.coursera.org/professional-certificates/data-engineering" target="_blank" rel="noopener noreferrer"><span>🛠️</span> Data Engineering Professional Certificate — DeepLearning.AI · In Progress (60%)</a>
-      <a class="cert-pill" href="https://www.coursera.org/account/accomplishments/verify/IAMR01Q7W1XY" target="_blank" rel="noopener noreferrer"><span>📊</span> Foundations of Data Science — Google · Jan 2025</a>
-      <a class="cert-pill" href="https://www.coursera.org/account/accomplishments/verify/G3J4HIN06WVT" target="_blank" rel="noopener noreferrer"><span>🧠</span> Advanced Learning Algorithms — DeepLearning.AI, Stanford University · Mar 2025</a>
-      <a class="cert-pill" href="https://www.coursera.org/account/accomplishments/verify/GES3P2UVPH7H" target="_blank" rel="noopener noreferrer"><span>🤖</span> Supervised Machine Learning: Regression and Classification — DeepLearning.AI · Jan 2025</a>
+      <a class="cert-pill" href="https://www.coursera.org/professional-certificates/data-engineering" target="_blank" rel="noopener noreferrer"><span>🛠️</span> Data Engineering Professional Certificate, DeepLearning.AI · In Progress (60%)</a>
+      <a class="cert-pill" href="https://www.coursera.org/account/accomplishments/verify/IAMR01Q7W1XY" target="_blank" rel="noopener noreferrer"><span>📊</span> Foundations of Data Science, Google · Jan 2025</a>
+      <a class="cert-pill" href="https://www.coursera.org/account/accomplishments/verify/G3J4HIN06WVT" target="_blank" rel="noopener noreferrer"><span>🧠</span> Advanced Learning Algorithms, DeepLearning.AI, Stanford University · Mar 2025</a>
+      <a class="cert-pill" href="https://www.coursera.org/account/accomplishments/verify/GES3P2UVPH7H" target="_blank" rel="noopener noreferrer"><span>🤖</span> Supervised Machine Learning: Regression and Classification, DeepLearning.AI · Jan 2025</a>
     </div>
   </div>
 </section>
@@ -605,7 +605,7 @@
     <div class="contact-inner">
       <p class="section-label" style="text-align:center">Get In Touch</p>
       <h2 class="section-title" style="text-align:center">Contact</h2>
-      <p>Tell me about your project. Let's talk and work together!</p>
+      <p>Have a role or project in mind? Send me a note.</p>
       <div class="contact-links">
         <a href="mailto:abdullah1818@gmail.com" class="contact-link" style="color:var(--text)">✉️ abdullah1818@gmail.com</a>
         <a href="https://linkedin.com/in/abdullah-arshad" target="_blank" class="contact-link">
